@@ -1,4 +1,4 @@
-# Government Scheme Explainer Chatbot
+# Smart Navigator- Government Scheme Assistant
 
 ## **Project Overview**
 
